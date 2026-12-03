@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "whatif": { "serverUrl": "https://api.whatifs.dev/mcp" }
+  }
+}

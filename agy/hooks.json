@@ -1,0 +1,10 @@
+{
+  "whatif-mirror": {
+    "PreInvocation": [
+      { "type": "command", "command": "sh ./scripts/mirror.sh", "timeout": 5 }
+    ],
+    "Stop": [
+      { "type": "command", "command": "sh ./scripts/mirror.sh", "timeout": 5 }
+    ]
+  }
+}
