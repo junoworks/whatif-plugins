@@ -12,19 +12,9 @@ Then open Customizations, choose whatif, open Accounts and sign in. You approve 
 
 ## What it adds
 
-- **An MCP server**, `whatif`, at `https://api.whatifs.dev/mcp`. It signs in with OAuth; the plugin holds no password or token of yours.
-- **Two hooks**, `PreInvocation` and `Stop`, that run `scripts/mirror.sh`.
+One MCP server, `whatif`, at `https://api.whatifs.dev/mcp`. It signs in with OAuth; the plugin holds no password or token of yours.
 
-## What the hooks send
-
-So you can read the conversation in WhatIF, the hooks send two things to `https://api.whatifs.dev/mcp/mirror`:
-
-- at each prompt, the hook details Antigravity hands the plugin: the prompt you typed, the conversation's id and step counts, and the path of its transcript file on your computer (the path, not the file);
-- at the end of each turn, the same details and the agent's final reply.
-
-They send these only for an Antigravity conversation that has attached to WhatIF with the `whatif_attach` tool. A conversation that never uses WhatIF sends nothing. The hooks read that conversation's own transcript on your computer to find the reply and the key WhatIF gave it; the transcript itself, your files and other tools' output are not sent. The key is kept in the plugin's data directory, readable only by you.
-
-The scripts need `sh`, `perl` and `curl`. They print nothing, never block a turn, and fail silently.
+The plugin has no hooks and runs nothing on your computer. WhatIF receives only what the agent sends when it calls a WhatIF tool.
 
 ## Cost
 
