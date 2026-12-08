@@ -2,5 +2,13 @@
   "name": "whatif",
   "displayName": "WhatIF",
   "version": "1.0.0",
-  "description": "WhatIF's tools, with your prompts and agy's replies shown in WhatIF."
+  "description": "Work in your WhatIF space from Antigravity: canvas, files, jobs, pictures, clips and sound. Your prompts and agy's replies show in WhatIF.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Juno Design, Inc.",
+    "email": "anything@whatifs.dev",
+    "url": "https://whatifs.dev"
+  },
+  "homepage": "https://whatifs.dev",
+  "repository": "https://github.com/junoworks/whatif-plugins"
 }
